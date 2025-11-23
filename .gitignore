@@ -1,3 +1,5 @@
-*.so
-*Zone.Identifier
 *.d
+*.pcm
+*.so
+*.swp
+*Zone.Identifier
