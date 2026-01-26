@@ -40,6 +40,20 @@
    separator, Rec->typ_rachunku, separator, Rec->data);
  }
 
+// *****************
+  void TDane_Print::Pisz_Data(TDane_Rec* qRec, FILE* qf)
+ {
+  Rec = qRec;
+  f = qf;
+  Pisz_Data();
+ }
+
+// *****************
+  void TDane_Print::Pisz_Data(void)
+ {
+  fprintf(f, "%s\n",
+    Rec->data);
+ }
 
 
 

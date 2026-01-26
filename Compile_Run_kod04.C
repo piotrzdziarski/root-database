@@ -9,7 +9,7 @@
   k = k || gROOT->LoadMacro("TSetReadBranches.cpp+");
   k = k || gROOT->LoadMacro("TEntry.cpp+");
 
-  k = k || gROOT->LoadMacro("kod04.C+");
+  k = k || gROOT->LoadMacro("kod04.C");
 
   Int_t kk = -1;
   if (!k) {

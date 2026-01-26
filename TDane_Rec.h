@@ -20,15 +20,15 @@
   float koszt_uslugi;
   char typ_rachunku[Dlugosc_nazwy];
   char data[Dlugosc_daty];
-
+  
   void Zeros();
   void Zero_char(char* c, int L = Dlugosc_nazwy);
 
   TDane_Rec(){Zeros();};
   ~TDane_Rec(){};
 
-  void Kopiuj_do(TDane_Rec* R);
-  void Kopiuj_z(TDane_Rec* R);
+  void Kopiuj_do(TDane_Rec* R);     
+  void Kopiuj_z(TDane_Rec* R);     
  };
 
 #endif

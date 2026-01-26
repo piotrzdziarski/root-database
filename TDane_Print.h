@@ -18,11 +18,13 @@
 
   public:
   TDane_Print();
-  TDane_Print(TDane_Rec* qRec, FILE* qf = stdout, bool NiePisz = false);
+  TDane_Print(TDane_Rec* qRec, FILE* qf = stdout, bool NiePisz = true);
   ~TDane_Print(){}; 
  
   void Pisz();
   void Pisz(TDane_Rec* qRec, FILE* qf = stdout);
+  void Pisz_Data();
+  void Pisz_Data(TDane_Rec* qRec, FILE* qf = stdout);
 
   char GetSeparator(void){return separator;}
   void SetSeparator(const char qseparator) {separator = qseparator;}

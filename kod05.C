@@ -24,9 +24,11 @@
   rec = new TDane_Rec();
   sBr = new TSetReadBranches(rec, ch);
   pisz = new TDane_Print(rec);
-  getE = new TEntry(rec, ch);
+  getE = new TEntry(rec, ch);   
 
-  getE->Get_Entry(204);
+
+
+  getE->Get_Entry(4);
   pisz->Pisz();
 
   return 0;

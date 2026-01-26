@@ -5,7 +5,7 @@
 
 #include "TSetReadBranches.h"
 
-// *****************
+// *****************  
   TSetReadBranches::TSetReadBranches(TDane_Rec* qRec, TTree* t)
  {
   Rec = qRec;
@@ -25,12 +25,12 @@
   d->SetBranchAddress("koszt_uslugi", &Rec->koszt_uslugi);
  }
 
-// *****************
+// *****************  
   TSetReadBranches::TSetReadBranches(TDane_Rec* qRec, TChain* qh)
  {
   Rec = qRec;
   d = NULL;
-  ch = qh;
+  ch = qh;;
 
   ch->SetBranchAddress("imie", Rec->imie);
   ch->SetBranchAddress("nazwisko", Rec->nazwisko);

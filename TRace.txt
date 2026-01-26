@@ -1,0 +1,476 @@
+.L Amus01.C+
+.L Amus01.C+
+.q
+.x Poch01.C
+double r = 25/2
+double r = 25./2
+79.6 / r
+double pi = TMath::Pi()
+79.6 / r / pi
+78.9 / r / pi
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.x Poch01.C
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.x Poch01.C
+pi
+PI
+Pi
+pi_
+.q
+.x Calk01.C
+.q
+.x Calk01.C
+.q
+.x Calk01.C
+.x Calk01.C
+.x Calk01.C
+.q
+.x Compile_Run_kod04.C
+.q
+.x Compile_Run_kod04.C
+.L kod04.C 
+kod04()
+.q
+.x Compile_Run_kod04.C
+.q
+.x Compile_Run_kod04.C
+.q
+.x Compile_Run_kod05.C
+.q
+.x Compile_Run_kod05.C
+ch->GetEntries()
+getE->Get_Entry(0)
+.q
+.x Compile_Run_kod04.C
+.q
+.x Compile_Run_kod04.C
+.q
+.x Compile_Run_kod05.C
+.q
+.x Compile_Run_kod05.C
+.q
+.x Compile_Run_kod05.C
+getE->Get_Entry(204)
+ pisz->Pisz();
+for (int i=0; i<400; i++){getE->Get_Entry(i); if (rec->nazwisko[0] == 'F') pisz->Pisz();}
+for (int i=0; i<400; i++){getE->Get_Entry(i); if (rec->nazwisko[0] == 'N') pisz->Pisz();}
+for (int i=0; i<400; i++){getE->Get_Entry(i); if (!strncmp(rec->nazwisko,"No", 2)) pisz->Pisz();}
+.q
+.x Compile_Run_kod04A.C
+.q
+.x Compile_Run_kod04A.C
+.q
+.x Compile_Run_kod04A.C
+.q
+.x Compile_Run_kod04A.C
+.q
+TF1* fs = new TF1("fs", "sin(x)", -5, 5.0)
+TF1* fs = new TF1("fs", "sin(x)", -6, 6.0)
+fs->Draw()
+79.3/25
+79.3/25.1
+TMath::Pi()
+.q
+TF1* fs = new TF1("fs", "sin(x)", -6, 6.0)
+fs->Draw()
+double dx = 0.1
+for (int x=-6; x<6-dx; x+= 0.3) {TMarker* m = new TMarker(x, ((fs->Eval(x+dx) - fs->Eval(x))/dx, 20)); m->Draw();}
+for (int x=-6; x<6-dx; x+= 0.3) {TMarker* m = new TMarker(x, (fs->Eval(x+dx) - fs->Eval(x))/dx, 20); m->Draw();}
+TF1* fs = new TF1("fs", "sin(x)", -6, 6.0)
+fs->Draw()
+TF1* fs = new TF1("fs", "sin(x)", -6, 6.0)
+fs->Draw()
+double dx = 0.1
+for (int x=-6; x<6-dx; x+= 0.3) {TMarker* m = new TMarker(x, (fs->Eval(x+dx) - fs->Eval(x))/dx, 20); m->Draw();}
+TCanvas* cs = new TCanvas("cs", " sin i pochodna", 800, 700)
+TF1* fs = new TF1("fs", "sin(x)", -6, 6.0)
+fs->Draw()
+double dx = 0.1
+for (double x=-6; x<6-dx; x+= 0.3) {TMarker* m = new TMarker(x, (fs->Eval(x+dx) - fs->Eval(x))/dx, 20); m->Draw();}
+double dx = 0.0001
+for (double x=-6; x<6-dx; x+= 0.03) {TMarker* m = new TMarker(x, (fs->Eval(x+dx) - fs->Eval(x))/dx, 20); m->Draw();}
+.q
+TCanvas* cs = new TCanvas("cs", " sin i pochodna", 800, 700)
+TF1* fs = new TF1("fs", "sin(x)", -6, 6.0)
+double dx = 1e-16
+for (double x=-6; x<6-dx; x+= 0.03) {TMarker* m = new TMarker(x, (fs->Eval(x+dx) - fs->Eval(x))/dx, 20); m->Draw();}
+fs->Draw()
+double dx = 1e-14
+for (double x=-6; x<6-dx; x+= 0.03) {TMarker* m = new TMarker(x, (fs->Eval(x+dx) - fs->Eval(x))/dx, 20); m->Draw();}
+double dx = 1e-15
+for (double x=-6; x<6-dx; x+= 0.03) {TMarker* m = new TMarker(x, (fs->Eval(x+dx) - fs->Eval(x))/dx, 20); m->SetMarkerColor(kRed); m->Draw();}
+double dx = 3e-16
+for (double x=-6; x<6-dx; x+= 0.03) {TMarker* m = new TMarker(x, (fs->Eval(x+dx) - fs->Eval(x))/dx, 20); m->SetMarkerColor(kGreen); m->Draw();}
+:q
+.a
+.q
+.x Compile_Run_kod04.C
+.q
+.x Compile_Run_kod04.C
+.! ls -rtl
+.q
+.x Compile_Run_kod04A.C
+.q
+.x Compile_Run_kod05.C
+ getE->Get_Entry(204)
+pisz->Pisz();
+ getE->Get_Entry(34)
+pisz->Pisz();
+ getE->Get_Entry(234)
+pisz->Pisz();
+l
+.q
+time_t a = 2
+sizeof(time_t)
+.q
+.x Poch01.C
+.x Poch01.C
+.x Poch01.C
+.x Poch01.C
+.q
+.x Calk01.C
+fcos->Integral(0, 2)
+fcos->Integral(0, 5.6)
+.q
+.x Calk02.C
+.x Calk02.C
+.x Calk02.C
+.x Calk02.C
+.x Calk02.C
+.x Calk02.C
+.q
+.x Calk02.C
+.x Calk02.C
+.x Calk02.C
+.x Calk02.C
+.q
+.x Calk02.C
+.q
+.x Calk02.C
+.x Calk02.C
+.q
+.x Calk02.C
+.x Calk02.C
+.x Calk02.C
+.x Calk02.C
+.x Calk02.C
+.q
+.x Calk02.C
+.q
+.x Calk03.C
+fln->Eval(30)
+fln->Eval(60)
+fln->Eval(1800)
+fln->Eval(30) +  fln->Eval(60)
+exp(1)
+exp( 4.0943446)
+exp(fln->Eval(60))
+prinf("%30.27f\n", exp(fln->Eval(60)))
+double zz = exp(fln->Eval(60))
+zz
+prinf("%30.27f\n", zz)
+printf("%30.27f\n", zz)
+.q
+.x Poch01.C
+.q
+.x Poch01.C
+.x Poch01.C
+.x Poch01.C
+.x Poch01.C
+.x Poch01.C
+.x Poch01.C
+.q
+.x Calk01.C
+.x Calk01.C
+.x Calk01.C
+.q
+.x Compile_Run_kod05.C
+ getE->Get_Entry(204);
+pisz->Pisz()
+time_t = 4
+#include <time.h>
+time_t = 4
+sizeof(time_t)
+time_t t = 4
+.q
+.x Compile_Run_kod20.C
+.q
+.x Compile_Run_kod20.C
+.q
+.x Compile_Run_kod20.C
+.q
+.x Compile_Run_kod20.C
+string ww = "absdefg"
+ww(2,4)
+.q
+.x Compile_Run_kod20.C
+.q
+.x Compile_Run_kod20.C
+.q
+.x Compile_Run_kod20.C
+.q
+.x Compile_Run_kod20.C
+.x Compile_Run_kod20.C
+.q
+.x Compile_Run_kod20.C
+.q
+.x Compile_Run_kod20.C
+.q
+.x Compile_Run_kod20.C
+.q
+.q
+.x Compile_Run_kod20.C
+asciitime(TM)
+asciitime(&TM)
+asciitime(*TM)
+asctime(TM)
+mktime(TM)
+long ss = 1680692400
+TM = localtime(&ss)
+TM->tm_day
+TM->tm_mday
+.q
+.x Compile_Run_kod20.C
+.q
+.x Compile_Run_kod20.C
+.q
+TBrowser b
+tv__tree = (TTree *)0x640d85e6cc00;
+tv__tree_list->Add(tv__tree);
+tv__tree->Draw("t70","","", 3, 0);
+.q
+.x Compile_Run_kod20.C
+.a
+.q
+TBrowser b
+tv__tree = (TTree *)0x6057b2f1bb00;
+tv__tree_list->Add(tv__tree);
+tv__tree->Draw("t70","","", 400, 0);
+.q
+.x Compile_Run_kod21.C
+.q
+.x Compile_Run_kod21.C
+.q
+.x Compile_Run_kod21.C
+.q
+TRandom* r0 = new TRandom()
+r0->Rndm()
+r0->Rndm()
+r0->Rndm()
+r0->Rndm()
+r0->Rndm()
+r0->Rndm()
+r0->Rndm()
+r0->Rndm()
+r0->Rndm()
+TH1F* h = new TH1F("h", "rownomiernosc Rndm", 100, 0, 1) 
+int N =1000;
+for (int i=0; i<N; i++) {h->Fill(r0->Rndm());}
+h->Draw()
+.q
+r0->Rndm()
+TRandom* r0 = new TRandom()
+TH1F* h = new TH1F("h", "rownomiernosc Rndm", 100, 0, 1) 
+int N =1000000;
+for (int i=0; i<N; i++) {h->Fill(r0->Rndm());}
+h->Draw()
+.q
+TRandom* r0 = new TRandom()
+TH2F* h2 = new TH2F("h2", "Pi, kolo, Rndm", 100, 0,1,100,0,1) 
+int N = 100000
+int k = 0;
+for (int i=0; i<N; i++) {double x= r0->Rndm(); double y= r0->Rndm(); if(x*x+y*y <1.0) {h2->Fill(x,y); k++;}
+}
+k
+h2->Draw("lego")
+h2->Draw("lego2")
+TMath::Pi()
+TMath::Pi() / 4.0
+TMath::Pi() / 4.0 *N
+(double)(k * 4) / N
+.q
+TRandom* r0 = new TRandom()
+TH2F* h2 = new TH2F("h2", "Pi, kolo, Rndm", 100, 0,1,100,0,1) 
+int N = 10000000
+int k = 0;
+for (int i=0; i<N; i++) {double x= r0->Rndm(); double y= r0->Rndm(); h2->Fill(x,y); if(x*x+y*y <1.0) k++;}
+k
+(double)(k * 4) / N
+TMath::Pi()
+h2->Draw("lego2")
+TH1F hs = new TH1F("hs", "rozklad",80, 800, 1200)
+TH1F* hs = new TH1F("hs", "rozklad",80, 800, 1200)
+for(int i=1; i<=100; i++) for (int j=1; j<=100; j++) { hs->Fill(h2->GetBinContent(i,j);}
+for(int i=1; i<=100; i++) for (int j=1; j<=100; j++) { hs->Fill(h2->GetBinContent(i,j));}
+hs->Draw()
+.q
+TRandom* r0 = new TRandom()
+const int N = 1000;
+double t[1000];
+for (int i=0; i<N; i++) {t[i] = 100.0* r0->Rndm();}
+int inx[N]
+.q
+TRandom* r0 = new TRandom()
+const int N = 1000;
+double t[N];
+int inx[N];
+for (int i=0; i<N; i++) {t[i] = 100.0* r0->Rndm();}
+TMath::Sort(N, t, inx, flase)
+TMath::Sort(1000, t, inx, flase)
+TMath::Sort(1000, t, inx, false)
+inx[0]
+inx[999]
+TH1F* hs = new TH1F("hs", "rozklad",100,0, 2)
+for (int i=1; i<N; i++) {hs->Fill(t[inx[i]] - t[inx[i-1]]);}
+hs->Draw()
+.q
+TRandom* r0 = new TRandom()
+const int N = 100000;
+int inx[N];
+double t[N];
+for (int i=0; i<N; i++) {t[i] = 100.0* r0->Rndm();}
+TH1F* hs = new TH1F("hs", "rozklad",100,0, 1.5)
+TMath::Sort(1000, t, inx, false)
+TMath::Sort(N, t, inx, false)
+for (int i=1; i<N; i++) {hs->Fill(t[inx[i]] - t[inx[i-1]]);}
+hs->Draw()
+.q
+TRandom* r0 = new TRandom()
+const int N = 100000;
+int inx[N];
+double t[N];
+for (int i=0; i<N; i++) {t[i] = 100.0* r0->Rndm();}
+TMath::Sort(N, t, inx, false)
+TH1F* hs = new TH1F("hs", "rozklad",100,0, 1.5)
+hs->Draw()
+.q
+TRandom* r0 = new TRandom()
+const int N = 100000;
+double* t = new double[N];
+int* inx = new int[N];
+for (int i=0; i<N; i++) {t[i] = 100.0* r0->Rndm();}
+TMath::Sort(N, t, inx, false)
+TH1F* hs = new TH1F("hs", "rozklad",100,0, 1.5)
+for (int i=1; i<N; i++) {hs->Fill(t[inx[i]] - t[inx[i-1]]);}
+hs->Draw()
+hs->Draw("hist")
+.q
+TRandom* r0 = new TRandom()
+const int N = 10000;
+int* inx = new int[N];
+double* t = new double[N];
+for (int i=0; i<N; i++) {t[i] = 100.0* r0->Rndm();}
+TMath::Sort(N, t, inx, false)
+inx[0]
+t[6916]
+TH1F* hs = new TH1F("hs", "rozklad",100,0, 0.1)
+for (int i=1; i<N; i++) {hs->Fill(t[inx[i]] - t[inx[i-1]]);}
+hs->Draw("hist")
+.q
+.L TNewInpFileRead.cpp 
+.x kod04.C 
+.x kod04.C 
+d
+d->ListOfBranches()->ls()
+d->GetListOfBranches()->ls()
+.q
+.L TDane_Rec.cpp
+.L TNewInpFileRead.cpp 
+.L TDane_Rec.cpp 
+.L TSetReadBranches.cpp 
+.x kod04.C 
+.q
+.L TDane_Rec.cpp
+.L TNewInpFileRead.cpp 
+.L TSetReadBranches.cpp 
+.x kod04.C 
+d
+.L TDane_Rec.cpp
+.L TSetReadBranches.cpp 
+.L TNewInpFileRead.cpp 
+.x kod04.C 
+d
+rec->imie
+rec->Zeros()
+rec->imie
+rec->nr_tel 
+rec->koszt_uslugi 
+rec->nazwisko 
+d->GetEntry(5)
+rec->koszt_uslugi 
+rec->nr_tel 
+rec->nazwisko 
+rec->imie
+d->GetEntry(50)
+rec->nazwisko 
+rec->imie
+rec->nr_tel 
+rec->koszt_uslugi 
+d->SetBranchStatus("*", 1);
+d->GetEntry(50)
+rec->imie
+rec->koszt_uslugi 
+rec->kod_pocztowy 
+.q
+.x Compile_Run_kod04.C
+.q
+.x Compile_Run_kod04.C
+.q
+.L TNewInpFileRead.cpp+
+.L kod04_1.C 
+kod04()
+.q 
+.L TNewInpFileRead.cpp+
+.L kod04_2.C 
+kod04()
+.q
+.x Compile_Run_kod05.C
+.q
+.x Compile_Run_kod05.C
+getE
+getE->Get_Entry(204)
+pisz->Pisz()
+getE->Get_Entry(404)
+pisz->Pisz()
+const int N = ch->GetEntries()
+long* tel = new long[N];
+int* inx = new int[N];
+for (int i=0; i<N; i++) {getE->Get_Entry(i); tel[i] = rec->ne_tel;}
+for (int i=0; i<N; i++) {getE->Get_Entry(i); tel[i] = rec->nr_tel;}
+tel[10]
+TMath::Sort(N, tel, inx, 0)
+ for (int i=0; i<10; i++) {printf("i= %4d inx= %4d nr= %10ld\n", i, inx[i], tel[inx[i]]);}
+ for (int i=N-10; i<N; i++) {printf("i= %4d inx= %4d nr= %10ld\n", i, inx[i], tel[inx[i]]);}
+char Naz[N][64];
+N
+.q
