@@ -39,19 +39,26 @@
 
   int Nall = d->GetEntries();
   unsigned int* Ttel = new unsigned int[Nall];
-  int* index = new int[Nall];
+  float* Tkoszt = new float[Nall];
+  char** Tnazwisko = new char[Nall][64];
+  int* indexTel = new int[Nall];
+  int* indexKoszt = new int[Nall];
   for(int i=0; i<Nall; i++) {
     int k = d->GetEntry(i);
     Ttel[i] = rec->nr_tel;
+    Tkoszt[i] = rec->koszt_uslugi;
+	Tnazwisko[i] = rec->nazwisko;
 
     //if (rec->koszt_uslugi >= 200) {
     //  printf(" i= %4d k= %10d koszt = %9.3f  tel: %12u imie: %20s nazwisko %20s\n", i, k, rec->koszt_uslugi, rec->nr_tel, rec->imie, rec->nazwisko);
     //}
   }
-  TMath::Sort(Nall, Ttel, index, false);
-  for(int ii=0; ii<Nall; ii++) {
-    printf(" ii = %3d index[ii] = %3d Ttel[index[ii]] = %u\n", ii, index[ii], Ttel[index[ii]]);
-  }
+  TMath::Sort(Nall, Ttel, indexTel, false);
+  TMath::Sort(Nall, Tkoszt, indexKoszt, false);
+  /*for(int ii=0; ii<Nall; ii++)
+    printf(" ii = %3d indexTel[ii] = %3d Ttel[indexTel[ii]] = %u\n", ii, indexTel[ii], Ttel[indexTel[ii]]);*/
+  for(int ii=0; ii<Nall; ii++)
+    printf(" ii = %3d indexKoszt[ii] = %3d Tkoszt[indexTel[ii]] = %f\n", ii, indexKoszt[ii], Tkoszt[indexKoszt[ii]]);
 
   return 0;
  }
